@@ -190,4 +190,17 @@ body {
   .botao {
     width: 100%;
   }
+
+  .adicionar {
+    flex-direction: column;
+  }
+
+  .adicionar input {
+    width: 100%;
+  }
+
+  .botao-azul {
+    width: 100%;
+    padding: 12px;
+  }
 }
